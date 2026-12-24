@@ -173,7 +173,9 @@ A criterion that cannot be verified is left out, and the total is rescaled to 10
 |---|---|---|
 | Harmful | Dead buttons, invented testimonials, false success messages, missing error states | Scored as P0 to P3 |
 | Content | Empty marketing verbs, headlines that fit any product, machine-translated phrasing | P2 or P3 |
-| Visual | Default purple-blue gradients, three identical cards, emoji as icons | Suggestion only |
+| Visual | Default gradients and color palettes, three identical cards, formulaic decoration, emoji as icons | Suggestion only |
+
+A look that the brief or the brand explicitly asks for is not counted as slop.
 
 The rating is reported apart from the score:
 

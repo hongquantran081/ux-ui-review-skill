@@ -29,7 +29,7 @@ Mức nặng theo tác hại thật. Ví dụ S1 ở nút thanh toán là P0, �
 | S8 | Động từ quảng cáo rỗng: "nâng tầm", "bứt phá", "khai phóng tiềm năng", "trải nghiệm liền mạch" |
 | S9 | Bộ ba tính từ trừu tượng: "Mạnh mẽ, trực quan, tinh tế" |
 | S10 | Tiêu đề đổi sang sản phẩm khác vẫn đúng: "Giải pháp toàn diện cho doanh nghiệp của bạn" |
-| S11 | Nhãn trang trí vô nghĩa: "TÍNH NĂNG", "PHẦN 01" trên mọi khối |
+| S11 | Nhãn trang trí vô nghĩa: "TÍNH NĂNG", "PHẦN 01" trên mọi khối; đánh số 01, 02, 03 cho nội dung không có thứ tự |
 | S12 | Rào đón: "Bạn có thể cân nhắc thử..." |
 | S13 | Tiếng Việt kiểu dịch máy, xưng hô lẫn lộn |
 
@@ -47,6 +47,12 @@ Mức nặng theo tác hại thật. Ví dụ S1 ở nút thanh toán là P0, �
 | S21 | Emoji làm biểu tượng | Một bộ icon thống nhất |
 | S22 | Kính mờ, phát sáng, hiệu ứng chồng nhau | Dùng một hiệu ứng, đúng chỗ |
 | S23 | Mọi khối đều trượt, mờ dần khi cuộn | Chỉ chuyển động khi có mục đích |
+| S24 | Tiêu đề chỉ nhấn một từ bằng màu, in nghiêng hoặc đậm | Để câu chữ tự mang trọng tâm |
+| S25 | Trang trí khuôn mẫu: nhãn IN HOA trên mọi tiêu đề, chuỗi "A · B · C", mũi tên "→" sau nút, chữ monospace cho nhãn nhỏ | Giữ lại thứ mang thông tin |
+| S26 | Bảng màu và phong cách mặc định: nền kem với serif và màu đất nung; nền gần đen với một màu neon; kiểu báo giấy kẻ mảnh, không bo góc | Chọn theo chủ đề và người dùng |
+| S27 | Đầu trang theo công thức: số to, nhãn nhỏ, vài số phụ, gradient | Mở đầu bằng thứ đặc trưng nhất của sản phẩm |
+
+**Ngoại lệ:** đề bài, nhận diện thương hiệu hoặc người dùng yêu cầu đúng phong cách đó thì không tính là slop. Chưa biết thì hỏi, hoặc ghi là giả định. Các dấu hiệu S24 đến S27 chủ yếu hợp với trang giới thiệu, landing page.
 
 Nếu một mục nhóm 3 gây lỗi thật (ví dụ chữ trên gradient không đủ tương phản) thì ghi theo lỗi đó ở mục 3.
 

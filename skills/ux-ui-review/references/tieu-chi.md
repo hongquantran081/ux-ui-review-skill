@@ -62,6 +62,7 @@
 - E6 [T] Màn rỗng: giải thích giá trị và gợi hành động. Phân biệt rỗng lần đầu, đã dọn hết, không có kết quả.
 - E7 [T] Xác nhận xoá nêu rõ số lượng và hậu quả.
 - E8 [T] Không còn chữ mẫu, dữ liệu giả, nút thử nghiệm.
+- E9 [T] Một hành động giữ một tên suốt luồng (nút "Xuất bản" thì thông báo là "Đã xuất bản").
 
 ### F. Tương tác và trạng thái (10)
 - F1 [T] Đủ trạng thái khi áp dụng được: default, hover, focus, active, disabled, loading, error, selected.
