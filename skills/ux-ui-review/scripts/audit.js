@@ -1,10 +1,10 @@
-// Chạy trong trang đang review. Chỉ đọc, không sửa gì. Trả về JSON.
+// Run inside the page under review. Read-only; returns JSON.
 (() => {
   const LIMIT = 25;
   const cv = document.createElement('canvas');
   cv.width = cv.height = 1;
   const ctx = cv.getContext('2d', { willReadFrequently: true });
-  // Đọc mọi cú pháp màu (rgb, oklch, color()...) qua canvas
+  // Read any color syntax (rgb, oklch, color()...) through a canvas
   const parse = (c) => {
     ctx.clearRect(0, 0, 1, 1);
     ctx.fillStyle = c;
@@ -40,7 +40,7 @@
     const text = (el.innerText || el.value || el.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ');
     return text ? `${s} "${text.slice(0, 40)}"` : s;
   };
-  // Nền thực: gộp các lớp từ phần tử lên gốc. null = có ảnh hoặc gradient, không đo được
+  // Effective background: blend layers from the element to the root. null = image or gradient, cannot measure
   const background = (el) => {
     const layers = [];
     for (let n = el; n; n = n.parentElement) {
@@ -72,7 +72,7 @@
   const SEL = 'a[href],button,input:not([type=hidden]),select,textarea,summary,[role=button],[role=link],[role=tab],[role=checkbox],[role=switch],[onclick]';
   const controls = all.filter((el) => el.matches(SEL));
   const rects = controls.map((el) => el.getBoundingClientRect());
-  // Liên kết nằm trong câu chữ được miễn (2.5.8 inline)
+  // Links inside a sentence are exempt (2.5.8 inline)
   const inline = (el) => el.tagName === 'A' && getComputedStyle(el).display === 'inline' &&
     el.parentElement.textContent.trim().length > el.textContent.trim().length;
   const smallTargets = [];
@@ -81,7 +81,7 @@
     if ((r.width >= 24 && r.height >= 24) || inline(el)) return;
     const cx = r.x + r.width / 2;
     const cy = r.y + r.height / 2;
-    // Ngoại lệ khoảng cách: vòng tròn 24px không chạm đích khác
+    // Spacing exception: a 24px circle that touches no other target
     const crowded = rects.some((o, j) => {
       if (j === i || controls[j].contains(el) || el.contains(controls[j])) return false;
       if (o.width < 24 || o.height < 24) return Math.hypot(o.x + o.width / 2 - cx, o.y + o.height / 2 - cy) < 24;
@@ -103,7 +103,7 @@
   };
   const unnamed = controls.filter((el) => !name(el)).map((el) => {
     const hint = el.getAttribute('placeholder');
-    return label(el) + (hint ? ` (chỉ có placeholder "${hint}")` : '');
+    return label(el) + (hint ? ` (placeholder only: "${hint}")` : '');
   });
 
   const text = document.body.innerText;

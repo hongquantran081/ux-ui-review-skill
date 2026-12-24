@@ -1,76 +1,77 @@
 # AI slop
 
-**Ký hiệu tầng**
+**Rule tiers**
 
-| Tầng | Nghĩa | Được xếp mức |
-|
-## 5A. AI slop (giao diện kiểu "máy làm đại")
-
-**AI slop** là giao diện ghép từ lựa chọn mặc định, không xuất phát từ người dùng và nội dung cụ thể. Một dấu hiệu **không chứng minh** AI đã làm ra nó. Review chấm tác hại, không đoán tác giả.
-
-### Nhóm 1. Slop gây hại thật (xếp P0 đến P3, tính điểm vào tiêu chí tương ứng)
-
-| Mã | Tầng | Dấu hiệu | Tính vào |
-|---|---|---|---|
-| S1 | [C] | Nút, tab, bộ lọc, liên kết bấm vào không làm gì | A |
-| S2 | [C] | Số liệu, đánh giá, lời chứng thực, logo khách hàng bịa đặt | I |
-| S3 | [C] | Báo thành công nhưng dữ liệu không đổi | F |
-| S4 | [T] | Chữ mẫu, "Item 1", "John Doe", dữ liệu giả còn sót | E |
-| S5 | [T] | Chỉ có trường hợp đẹp: thiếu màn lỗi, rỗng, đang tải | F |
-| S6 | [T] | Vỡ bố cục khi nội dung dài hơn mẫu hoặc màn hình hẹp | G |
-| S7 | [T] | Tính năng, mục menu, biểu đồ thêm cho đầy, không phục vụ tác vụ nào | A, B |
-
-Mức nặng theo tác hại thật. Ví dụ S1 ở nút thanh toán là P0, ở một liên kết chân trang là P2.
-
-### Nhóm 2. Slop nội dung (xếp P2 hoặc P3, tính vào E)
-
-| Mã | Dấu hiệu |
-|---|---|
-| S8 | Động từ quảng cáo rỗng: "nâng tầm", "bứt phá", "khai phóng tiềm năng", "trải nghiệm liền mạch" |
-| S9 | Bộ ba tính từ trừu tượng: "Mạnh mẽ, trực quan, tinh tế" |
-| S10 | Tiêu đề đổi sang sản phẩm khác vẫn đúng: "Giải pháp toàn diện cho doanh nghiệp của bạn" |
-| S11 | Nhãn trang trí vô nghĩa: "TÍNH NĂNG", "PHẦN 01" trên mọi khối; đánh số 01, 02, 03 cho nội dung không có thứ tự |
-| S12 | Rào đón: "Bạn có thể cân nhắc thử..." |
-| S13 | Tiếng Việt kiểu dịch máy, xưng hô lẫn lộn |
-
-### Nhóm 3. Slop thị giác (tầng [G], không trừ điểm)
-
-| Mã | Dấu hiệu | Gợi ý thay |
+| Tier | Meaning | Severity allowed |
 |---|---|---|
-| S14 | Gradient tím-xanh mặc định | Màu theo thương hiệu, một màu nhấn |
-| S15 | Ba thẻ tính năng giống hệt nhau | Cho một mục dẫn đầu |
-| S16 | Mọi thứ căn giữa | Lưới có chủ đích |
-| S17 | Lặp một kiểu khối từ trên xuống | Đổi bố cục theo nội dung |
-| S18 | Một độ bo góc, một bóng đổ cho mọi thứ | Phân cấp theo vai trò |
-| S19 | Thẻ lồng trong thẻ, viền và hộp thừa | Dùng khoảng trắng |
-| S20 | Viền màu dày một cạnh trên thẻ và cảnh báo | Biểu tượng kèm chữ |
-| S21 | Emoji làm biểu tượng | Một bộ icon thống nhất |
-| S22 | Kính mờ, phát sáng, hiệu ứng chồng nhau | Dùng một hiệu ứng, đúng chỗ |
-| S23 | Mọi khối đều trượt, mờ dần khi cuộn | Chỉ chuyển động khi có mục đích |
-| S24 | Tiêu đề chỉ nhấn một từ bằng màu, in nghiêng hoặc đậm | Để câu chữ tự mang trọng tâm |
-| S25 | Trang trí khuôn mẫu: nhãn IN HOA trên mọi tiêu đề, chuỗi "A · B · C", mũi tên "→" sau nút, chữ monospace cho nhãn nhỏ | Giữ lại thứ mang thông tin |
-| S26 | Bảng màu và phong cách mặc định: nền kem với serif và màu đất nung; nền gần đen với một màu neon; kiểu báo giấy kẻ mảnh, không bo góc | Chọn theo chủ đề và người dùng |
-| S27 | Đầu trang theo công thức: số to, nhãn nhỏ, vài số phụ, gradient | Mở đầu bằng thứ đặc trưng nhất của sản phẩm |
+| **[C] Standard** | A published standard (WCAG...) or a blocked task | P0 to P3 |
+| **[T] Convention** | Heuristics, platform conventions, widely accepted practice | P1 to P3 (P0 if it truly blocks the task) |
+| **[G] Taste** | Aesthetic choice | Suggestion only, no score impact |
 
-**Ngoại lệ:** đề bài, nhận diện thương hiệu hoặc người dùng yêu cầu đúng phong cách đó thì không tính là slop. Chưa biết thì hỏi, hoặc ghi là giả định. Các dấu hiệu S24 đến S27 chủ yếu hợp với trang giới thiệu, landing page.
+**AI slop** is an interface assembled from default choices rather than from its specific users and content. A sign **does not prove** AI made it. The review judges harm and does not guess the author.
 
-Nếu một mục nhóm 3 gây lỗi thật (ví dụ chữ trên gradient không đủ tương phản) thì ghi theo lỗi đó ở mục 3.
+## Group 1. Slop that does real harm (P0 to P3, scored under the matching criterion)
 
-### Ba phép thử nhanh
+| Code | Tier | Sign | Counts under |
+|---|---|---|---|
+| S1 | [C] | Buttons, tabs, filters or links that do nothing | A |
+| S2 | [C] | Invented figures, ratings, testimonials or customer logos | I |
+| S3 | [C] | Success reported but data unchanged | F |
+| S4 | [T] | Leftover placeholder text, "Item 1", "John Doe", fake data | E |
+| S5 | [T] | Happy path only: no error, empty or loading screens | F |
+| S6 | [T] | Layout breaks with longer content than the sample or a narrow screen | G |
+| S7 | [T] | Features, menu items or charts added as filler, serving no task | A, B |
 
-1. **Đổi logo:** thay tên và logo sang ngành khác, trang vẫn hợp lý thì thiết kế chung chung.
-2. **Xoá trang trí:** bỏ gradient, bóng, icon mà không mất thông tin thì chúng đang thừa.
-3. **Nội dung thật:** thay bằng tên dài, danh sách rỗng, 100 mục; xem còn đứng vững không.
+Severity follows the actual harm. S1 on a pay button is P0; on a footer link it is P2.
 
-### Cách kết luận
+## Group 2. Content slop (P2 or P3, counted under E)
 
-Báo riêng một dòng **Mức slop**, không cộng vào 100 điểm:
-
-| Mức | Điều kiện (đề xuất) |
+| Code | Sign |
 |---|---|
-| Thấp | Không có lỗi nhóm 1 ở mức P0, P1; tối đa 2 dấu hiệu nhóm 2 và 3 |
-| Vừa | Không có lỗi nhóm 1 ở mức P0, P1; có 3 đến 6 dấu hiệu nhóm 2 và 3 |
-| Cao | Có lỗi nhóm 1 ở mức P0 hoặc P1, hoặc từ 7 dấu hiệu nhóm 2 và 3 |
+| S8 | Empty marketing verbs: "elevate", "unleash", "supercharge", "seamless experience"; in Vietnamese "nâng tầm", "bứt phá", "khai phóng tiềm năng", "trải nghiệm liền mạch" |
+| S9 | Triplets of abstract adjectives: "Powerful, intuitive, elegant" |
+| S10 | Headlines that stay true for any other product: "The complete solution for your business" |
+| S11 | Meaningless decorative labels: "FEATURES", "PART 01" on every block; numbering 01, 02, 03 on content with no sequence |
+| S12 | Hedging: "You might consider trying..." |
+| S13 | Machine-translated phrasing, mixed forms of address |
 
-Lỗi nhóm 1 ở mức P2, P3 không làm đổi mức slop vì đã bị trừ điểm ở tiêu chí tương ứng. Mỗi mã chỉ đếm một lần.
+## Group 3. Visual slop (tier [G], no score impact)
 
+| Code | Sign | Suggestion |
+|---|---|---|
+| S14 | Default purple-blue gradient | Brand colors, one accent |
+| S15 | Three identical feature cards | Let one item lead |
+| S16 | Everything centered | A deliberate grid |
+| S17 | One block pattern repeated top to bottom | Vary layout with content |
+| S18 | One corner radius and one shadow for everything | Hierarchy by role |
+| S19 | Cards nested in cards, extra borders and boxes | Use whitespace |
+| S20 | Thick colored border on one side of cards and alerts | Icon plus text |
+| S21 | Emoji as icons | One consistent icon set |
+| S22 | Glassmorphism, glow, stacked effects | One effect, in the right place |
+| S23 | Every block slides or fades in on scroll | Motion only with a purpose |
+| S24 | A single word in a headline accented with color, italic or bold | Let the wording carry the emphasis |
+| S25 | Template decoration: all-caps eyebrow on every heading, "A · B · C" strings, "→" after buttons, monospace small labels | Keep what carries information |
+| S26 | Default palettes and styles: cream background with serif and terracotta; near-black with one neon accent; broadsheet hairlines with no rounded corners | Choose from the subject and the users |
+| S27 | Formulaic hero: big number, small label, a few supporting stats, gradient | Open with what is most characteristic of the product |
+
+**Exception:** a style the brief, the brand or the user explicitly asks for is not slop. If unsure, ask, or record it as an assumption. S24 to S27 mainly apply to marketing and landing pages.
+
+If a group 3 item causes a real defect (for example, text over a gradient without enough contrast), report it as that defect under the criteria.
+
+## Three quick tests
+
+1. **Swap the logo:** if the page still makes sense with another industry's name and logo, the design is generic.
+2. **Strip decoration:** if removing gradients, shadows and icons loses no information, they are surplus.
+3. **Real content:** use long names, an empty list, 100 items; see whether it holds up.
+
+## Rating
+
+Report a separate **Slop rating** line; it is not added to the 100 points.
+
+| Rating | Condition (proposal) |
+|---|---|
+| Low | No group 1 finding at P0 or P1; at most 2 signs from groups 2 and 3 |
+| Medium | No group 1 finding at P0 or P1; 3 to 6 signs from groups 2 and 3 |
+| High | A group 1 finding at P0 or P1, or 7 or more signs from groups 2 and 3 |
+
+Group 1 findings at P2 or P3 do not change the slop rating, because they already lower the matching criterion. Count each code once.

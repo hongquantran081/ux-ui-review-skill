@@ -4,7 +4,7 @@ An evidence-based UX/UI review skill for [Claude Code](https://claude.com/claude
 
 It answers one question: **can people get their task done, and what should be fixed first?** Every finding comes with a location, evidence, severity and a suggested fix, and every report states what could not be verified.
 
-> The skill's instructions and reference files are written in Vietnamese. It is instructed to write reports in the language you use.
+> The skill is written in English. It is instructed to write reports in the language you use.
 
 ## Contents
 
@@ -224,7 +224,7 @@ Its results are candidates, not confirmed findings. Check each one on screen.
 
 ### `contrast.py`
 
-Computes the WCAG contrast ratio of two colors (output is in Vietnamese):
+Computes the WCAG contrast ratio of two colors:
 
 ```bash
 python3 skills/ux-ui-review/scripts/contrast.py "#777777" "#ffffff"
@@ -236,11 +236,11 @@ python3 skills/ux-ui-review/scripts/contrast.py "#777777" "#ffffff"
 skills/ux-ui-review/
 ├── SKILL.md              Workflow, verification levels, safety rules
 ├── references/
-│   ├── tieu-chi.md       Criteria and scoring
+│   ├── criteria.md       Criteria and scoring
 │   ├── ai-slop.md        AI slop signs and rating
-│   ├── nen-tang.md       Web and mobile specifics
-│   ├── bao-cao.md        Report template
-│   └── nguon.md          Sources and verification notes
+│   ├── platforms.md      Web and mobile specifics
+│   ├── report.md         Report template
+│   └── sources.md        Sources and verification notes
 └── scripts/
     ├── audit.js          In-page measurements
     └── contrast.py       Contrast ratio
